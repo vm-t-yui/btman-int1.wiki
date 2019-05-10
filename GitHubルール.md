@@ -17,7 +17,7 @@ README サンプル
 ```
 外部ライブラリ用のディレクトリ
 
-TODO: na-me ファイル追加後README削除
+TODO: t.yui ファイル追加後README削除
 ```
 
 ### TIPS
