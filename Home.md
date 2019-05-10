@@ -1,5 +1,7 @@
-Welcome to the btman-int1 wiki!
+# ルール系
+* [GitHubルール](GitHubルール)
+* [コーディングルール](コーディングルール)
+* [PRルール](PRルール)
 
-必要な情報をここに書く
-
-[アプリ広告について](https://github.com/vm-t-yui/btman-int1.wiki.git)  
+# 開発メモ
+* [アプリ広告について](https://github.com/vm-t-yui/btman-int1.wiki.git)  
