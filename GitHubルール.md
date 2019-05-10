@@ -4,7 +4,7 @@
 - autocrlf=inputを推奨
   - commit 時に CRLF -> LF に変換されます
 
-### [PR について](pull-request)
+### [PR について](PRについて)
 - PR を出す際のルールです
 
 ### 空ディレクトリのコミットについて
