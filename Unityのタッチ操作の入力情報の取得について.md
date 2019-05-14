@@ -27,7 +27,8 @@ for (int i = 0; i < Input.touchCount; i++)
 {
    // タッチ箇所のそれぞれの情報を格納する
    touch[i] = Input.GetTouch(i);
+
+   // それぞれのタッチされている位置の座標をログに表示
+   Debug.Log(touch[i].position.ToString());
 }
-
-
 ```
