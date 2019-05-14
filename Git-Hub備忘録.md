@@ -4,4 +4,4 @@ GitHub備忘録
 1. エラー表示の右上の **「Resolve conflicts」** を押す  
 2. <<<<<<<と>>>>>>>で囲まれた ** 黄色い部分(コンフリクト部分) ** を消す
 3. 修正画面右上の **「Mark as resoved」** 押す  
-4.  **「 Commit changes」 ** を押す
+4.  **「 Commit changes」** を押す
