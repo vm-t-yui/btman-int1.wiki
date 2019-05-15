@@ -1,15 +1,25 @@
-### [GAME FEAT]
-・ゲームアプリ専用のASP（Application Service Provider）
+## [GAME FEAT]
+・ゲームアプリ専用のASP（Application Service Provider）  
 ・ASP → 業務用アプリケーションソフトの機能をネット経由で提供する事業者、またはサービスの  
 　　　　こと  
 ・インタースティシャル、ウォール、アイコンが使える  
 ・SDKの導入にGoogle Play Servicesへの対応が必要（もうしてる）  
 ・評判はいいらしい  
 ・プラグインにサンプルスクリプトも入ってる  
-・一応 [Android実装手順](http://wiki.gamefeat.net/Android_Unity%E5%AF%BE%E5%BF%9C_v3.3)  
+・一応 [Android実装手順](http://wiki.gamefeat.net/Android_Unity%E5%AF%BE%E5%BF%9C_v3.3)
+### 海外対応について
+【GAME FEAT公式のQ＆Aより】  
+基本的にGAME FEATは国内向けのサービス展開をしておりますので、国内と同じ案件を表示しており  
+ます。
+・海外から見たとき  
+　┗ GAME FEATを閲覧した場合でも広告一覧画面（日本語）の表示はされます。  
+　┗ 広告一覧画面に表示のあるアプリがその国で公開されているアプリであれば、その国の言語のマ  
+　　ーケットに正常に遷移します。但し、公開されていない場合は、ストアには遷移するものの「公  
+　　開されてません」という表示になります。  
+　┗ 海外からの成果が挙がった場合でも、正常に報酬額に反映されます。  
   
-### [アドフリくん]
-・スマホアプリ特化のSSP（Supply Side Platform）、海外対応  
+## [アドフリくん]
+・スマホアプリ特化のSSP（Supply Side Platform）  
 ・SSP → オンライン広告において、広告枠を提供しているメディア（Webサービス、アプリデベ  
 　　　　ロッパー）の広告枠販売や広告収益最大化などを支援するツールのこと  
 ・こっちもGoogle Play Servicesいる  
@@ -18,3 +28,5 @@
 ・ネット見た感じ、動画広告の実装方法はよく載ってるがそれ以外の記事が少ない気がする、  
 　探すの大変そう。  
 ・こっちも一応 [実装手順](https://docs.adfurikun.jp/movie/unity/2.15.1/)
+### 海外対応について
+[ホームページ](https://adfurikun.jp/adfurikun/)の下の方に対応している海外アドネットワーク記載
