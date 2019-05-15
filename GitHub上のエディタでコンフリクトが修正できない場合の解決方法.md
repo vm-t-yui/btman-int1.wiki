@@ -13,16 +13,17 @@
 今回の例では`test1`というブランチでプルリクを出した際にコンフリクトが起きてしまっている。
 
 # 解決方法
-## 1. コンフリクトが起きたブランチにmasterをマージする。  
+## 1. コンフリクトが起きたブランチにmasterをマージする  
 |![](http://drive.google.com/uc?export=view&id=1qP6WMJNgE97IXvLb7l6gxHjQhkIOS2La)|
 |:-:|  
 
 SourceTree上のマージをクリックすると、今までのコミットの一覧が表示されるので  
 **"最後にmasterにマージされたコミット"** を選択してコンフリクトを起こした`test1`にマージする。
 
-## 2. コンフリクト（競合）を解決する。
+## 2. コンフリクト（競合）を解決する
 |![](http://drive.google.com/uc?export=view&id=10qtt1oXWXcwPr-z3c_xswTmpwG_5BqnX)|
 |:-:|  
+
 |![](http://drive.google.com/uc?export=view&id=1lrWzoQYPk71pbpJyuulWcnrF2TQC35RW)|
 |:-:|  
 
@@ -33,3 +34,6 @@ masterをマージすると、コンフリクトが起きたことを表すメ�
 |:-:|  
 
 コンフリクトが解決したら、その旨を書いて再度プルリクエストを出せばOK！
+
+# 参考
+[GitHub – プルリク出してコンフリクトが Too complex な時](https://kei178.me/programming/235/)
