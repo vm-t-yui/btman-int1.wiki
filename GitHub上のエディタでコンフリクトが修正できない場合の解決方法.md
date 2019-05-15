@@ -8,4 +8,4 @@
 
 # 解決方法
 1. コンフリクトを起こしているブランチにmasterをマージする。   
-![aaa](https://drive.google.com/file/d/1sZfskwJ-_Myy7lRVgdohJ_Q1p7uVPdT5/view?usp=sharing)
+![aaa](https://drive.google.com/open?id=1sZfskwJ-_Myy7lRVgdohJ_Q1p7uVPdT5)
