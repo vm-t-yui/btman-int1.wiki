@@ -6,6 +6,6 @@
 ```
 というメッセージが出てしまい、コンフリクトが修正できない場合の解決方法を以下に記す。
 
-# 解決方法
-1. コンフリクトを起こしているブランチにmasterをマージする。   
-![](http://drive.google.com/uc?export=view&id=1VncBHkLa9sLOWKTyGSEIZxvMlSg0pFFW)
+# 解決方法  
+![](http://drive.google.com/uc?export=view&id=1VncBHkLa9sLOWKTyGSEIZxvMlSg0pFFW)  
+今回の例では`test1`というブランチでプルリクを出した際にコンフリクトが起きてしまっている。
