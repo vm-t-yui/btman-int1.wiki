@@ -29,4 +29,4 @@
 　探すの大変そう。  
 ・こっちも一応 [実装手順](https://docs.adfurikun.jp/movie/unity/2.15.1/)
 ### 海外対応について
-[ホームページ](https://adfurikun.jp/adfurikun/)の下の方に対応している海外アドネットワーク記載
+[サイト](https://adfurikun.jp/adfurikun/)の下の方に対応している海外アドネットワーク記載あり
