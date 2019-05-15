@@ -1,5 +1,5 @@
 ### [GAME FEAT]
-・ゲームアプリ専用のASP（Application Service Provider）、海外対応はしてないっぽい  
+・ゲームアプリ専用のASP（Application Service Provider）
 ・ASP → 業務用アプリケーションソフトの機能をネット経由で提供する事業者、またはサービスの  
 　　　　こと  
 ・インタースティシャル、ウォール、アイコンが使える  
