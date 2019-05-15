@@ -5,4 +5,4 @@
 
 # 開発メモ
 * [アプリ広告について](アプリ広告について)  
-* [GAME FEAT・アドフリくんについて](GAME FEAT・アドフリくんについて)
+* [GAME FEAT・アドフリくんについて](https://github.com/vm-t-yui/btman-int1.wiki.git)
