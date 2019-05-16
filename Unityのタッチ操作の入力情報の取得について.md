@@ -60,7 +60,7 @@ for (int i = 0; i < Input.touchCount; i++)
 </tr>
 <tr>
 <td>Ended</td>
- <td>話した瞬間</td>
+ <td>離した瞬間</td>
 </tr>
 <tr>
 <td>Canceled</td>
