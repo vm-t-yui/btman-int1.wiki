@@ -39,3 +39,31 @@ for (int i = 0; i < Input.touchCount; i++)
 この`phase`は`TouchPhase`という列挙型で定義されており、現在のタッチの状態を判定することができる。
 `TouchPhase`で定義されている定数は以下の通りである。
 
+<table>
+<tr>
+    <th>列挙体名</th>
+    <th>定数名</th>
+    <th>状態</th>
+  </tr>
+<tr>
+<td rowspan="5">TouchPhase </td>
+<td>Began</td>
+ <td>タッチした瞬間</td>
+</tr>
+<tr>
+<td>Moved</td>
+ <td>移動しているとき</td>
+</tr>
+<tr>
+<td>Stationary</td>
+ <td>移動はしていないが触れているとき</td>
+</tr>
+<tr>
+<td>Ended</td>
+ <td>話した瞬間</td>
+</tr>
+<tr>
+<td>Canceled</td>
+ <td>システムによってキャンセルされたとき</td>
+</tr>
+</table>
