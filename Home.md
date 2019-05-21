@@ -10,3 +10,4 @@
 # 開発メモ
 * [アプリ広告について](アプリ広告について)  
 * [[GAME FEAT・アドフリくんについて|GAME FEAT・アドフリくんの特徴]]  
+* [GooglePlayログイン](GooglePlayにログインするための準備（Android版）)  
