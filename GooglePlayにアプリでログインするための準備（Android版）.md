@@ -10,7 +10,7 @@
   
 5. Temp -> StagingArea -> res -> values -> strings.xmlに下記を追記。  
    `<string name="app_id">Application ID</string>`  
-                               ↳ここにGooglePlayConsoleのアプリIDを入力  
+　　　　　　　　　　　　　　　　　↳ここにGooglePlayConsoleのアプリIDを入力  
   
 6. 3で編集したAndroidManifest.xmlの<application>ブロック内に下記を追記。  
    `<meta-data android:name="com.google.android.gms.games.APP_ID"   
