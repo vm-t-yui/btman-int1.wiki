@@ -10,5 +10,6 @@ LWRP(Light Weight Renderer Pipeline)とは、モバイル向けの軽量、高�
 5. Window > Rendering > Lighting > Mixed Lighting > Lighting Made を Subtractiveに
 
 ### もう詳しいことはこのサイト見て
-[【 Unity道場 1月 ~LWRPとシェーダー~】軽量レンダーパイプライン、Light Weight Renderer Pipeline…とは](https://www.slideshare.net/UnityTechnologiesJapan/190130unitydojyo-tatsuhiko-yamamura)  
+[【 Unity道場 1月 LWRPとシェーダー】軽量レンダーパイプライン、Light Weight Renderer Pipeline…とは](https://www.slideshare.net/UnityTechnologiesJapan/190130unitydojyo-tatsuhiko-yamamura)  
+  
 [ライトウェイトレンダーパイプライン（LWRP） | Unity](https://unity.com/ja/lightweight-render-pipeline)
