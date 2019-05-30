@@ -12,6 +12,9 @@ LWRP(Light Weight Renderer Pipeline)とは、モバイル向けの軽量、高�
 4. Editor > Render Piepeline > Update Project Materials To Lightweight Materials > Prosessを押す
   
 5. Window > Rendering > Lighting > Mixed Lighting > Lighting Made を Subtractiveに
+  
+ちなみこれは既存のプロジェクトに導入する方法だけど、
+新規で最初っからLWRPを使うときは、templateをLightWeight RPにしてCreateProjectすれば、上の手順を踏まなくても最初っから導入されるよ
 
 ### もう詳しいことはこのサイト見て
 [【 Unity道場 1月 LWRPとシェーダー】軽量レンダーパイプライン、Light Weight Renderer Pipeline…とは](https://www.slideshare.net/UnityTechnologiesJapan/190130unitydojyo-tatsuhiko-yamamura)  
