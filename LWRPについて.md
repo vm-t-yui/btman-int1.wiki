@@ -1,5 +1,5 @@
 # LWRPとは？
-LWRP(Light Weight Renderer Pipeline)とは、モバイル向けの軽量、高速を優先としたもの。
+LWRP(Light Weight Renderer Pipeline)とは、モバイル向けに軽量、高速を優先としたスクリプタブルレンダーパイプライン。
 俺からしたら導入前と導入後は影が妙にリアルになったかな？くらいしかわからん。
 
 ### 導入手順
