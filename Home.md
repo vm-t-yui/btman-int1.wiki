@@ -11,4 +11,4 @@
 * [アプリ広告について](アプリ広告について)  
 * [[GAME FEAT・アドフリくんについて|GAME FEAT・アドフリくんの特徴]]  
 * [GooglePlayログイン](GooglePlayにアプリでログインするための準備（Android版）)  
-* [nend Unity実装手順](nend Unity実装手順)  
+* [nend実装手順](nend Unity実装手順)  
