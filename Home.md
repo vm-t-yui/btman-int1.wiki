@@ -11,4 +11,4 @@
 * [アプリ広告について](アプリ広告について)  
 * [[GAME FEAT・アドフリくんについて|GAME FEAT・アドフリくんの特徴]]  
 * [GooglePlayログイン](GooglePlayにアプリでログインするための準備（Android版）)  
-* [nend Unity実装手順](https://github.com/vm-t-yui/btman-int1.wiki.git)  
+* [nend Unity実装手順](nend Unity実装手順)  
