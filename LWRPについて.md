@@ -9,7 +9,7 @@ LWRP(Light Weight Renderer Pipeline)とは、モバイル向けに軽量、高�
   
 3. Editor > Project Settings > Graphics > Script Render Pipelineにさっき作ったアセットを入れる
   
-4. Editor > Render Piepeline > Update Project Materials To Lightweight Materials > Prosessを押す
+4. Edit > Render Piepeline > Update Project Materials To Lightweight Materials > Prosessを押す
   
 5. Window > Rendering > Lighting > Mixed Lighting > Lighting Made を Subtractiveに
   
