@@ -11,5 +11,5 @@
 * [アプリ広告について](アプリ広告について)  
 * [[GAME FEAT・アドフリくんについて|GAME FEAT・アドフリくんの特徴]]  
 * [GooglePlayログイン](GooglePlayにアプリでログインするための準備（Android版）)  
-* [[Windows版 AdMob広告実装手順|Windows版 AdMob広告実装手順]]  
+* [[AdMob広告実装手順|AdMob広告実装手順]]  
 * [[nend Unity実装手順|nend Unity実装手順]]  
